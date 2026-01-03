@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airlines International Travels</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-black px-6 py-4">
+  <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+
+    <!-- Logo -->
+    <div class="text-center md:text-left">
+      <span class="text-blue-500 text-3xl font-bold">AIR</span>
+      <span class="text-gray-400 text-3xl font-bold">LINES</span>
+      <p class="text-white text-sm">INTERNATIONAL TRAVELS</p>
+    </div>
+
+    <!-- Menu -->
+    <ul class="flex flex-col md:flex-row gap-5 mt-4 md:mt-0 text-center">
+      <li><a href="#" class="text-white hover:text-blue-500">HOME</a></li>
+      <li><a href="#" class="text-white hover:text-blue-500">OURCRAFT</a></li>
+      <li><a href="#" class="text-white hover:text-blue-500">SAFETY</a></li>
+      <li><a href="#" class="text-white hover:text-blue-500">CHARTERS</a></li>
+      <li><a href="#" class="text-white hover:text-blue-500">CONTACTS</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+<!-- ================= BANNER ================= -->
+<div class="w-full">
+  <img src="images/airoplane.jpeg"
+       alt="Airplane"
+       class="w-full h-[250px] md:h-[420px] object-cover">
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="max-w-7xl mx-auto px-4 py-10">
+  <div class="flex flex-col md:flex-row gap-8">
+
+    <!-- ========== LEFT SIDEBAR ========= -->
+    <aside class="w-full md:w-1/3 lg:w-1/4 bg-gray-200 p-6 rounded">
+
+      <h2 class="text-2xl font-semibold text-center text-gray-700 italic mb-6">
+        Your Flight Planner
+      </h2>
+
+      <!-- Trip Options -->
+       <div class="flex flex-wrap">
+      <div class="space-y-3 mb-6">
+        <label class="flex items-center gap-2">
+          <input type="radio" name="trip"> Round-trip
+        </label>
+        <label class="flex items-center gap-2 ">
+          <input type="radio" name="trip"> one way
+        </label>
+        </div>
+        <div class="flex flex-wrap">
+      <div class="space-y-3 mb-6">
+        <label class="flex items-center gap-2 ms-5">
+          <input type="radio" name="trip "> empty leg
+        </label>
+        <label class="flex items-center gap-2 ms-5">
+          <input type="radio" name="trip"> multi leg
+        </label>
+        </div>
+        
+      </div>
+
+      <!-- Form -->
+      <form class="space-y-4">
+        <input type="text" placeholder="Leaving From"
+               class="w-full p-2 border rounded">
+
+        <input type="text" placeholder="Going To"
+               class="w-full p-2 border rounded">
+
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input type="date" class="w-full p-2 border rounded">
+          <input type="time" class="w-full p-2 border rounded">
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input type="date" class="w-full p-2 border rounded">
+          <input type="time" class="w-full p-2 border rounded">
+        </div>
+
+        <input type="number" placeholder="Passengers"
+               class="w-full p-2 border rounded">
+
+        <button class="w-full bg-blue-900 text-white py-2 rounded hover:bg-blue-700">
+          GO!
+        </button>
+      </form>
+
+      <!-- Recent News -->
+      <div class="mt-10">
+        <h3 class="text-xl text-center text-gray-700 mb-4">Recent News</h3>
+        <ul class="space-y-3">
+          <li class="bg-white p-3 rounded shadow">
+            <h4 class="text-blue-800 font-semibold">Nemo enim ips am</h4>
+            <p class="text-sm text-gray-500">Nov 5, 2010</p>
+          </li>
+          <li class="bg-white p-3 rounded shadow">
+            <h4 class="text-blue-800 font-semibold">Voluptas aspernatur</h4>
+            <p class="text-sm text-gray-500">Nov 1, 2010</p>
+          </li>
+          <li class="bg-white p-3 rounded shadow">
+            <h4 class="text-blue-800 font-semibold">Sed quia consequuntur</h4>
+            <p class="text-sm text-gray-500">Oct 23, 2010</p>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ========== RIGHT CONTENT ========= -->
+    <main class="w-full md:w-2/3 lg:w-3/4 bg-white p-6 rounded shadow">
+
+      <h2 class="text-2xl font-bold text-center text-gray-700 mb-6">
+        Welcome to our website!
+      </h2>
+
+      <p class="text-blue-800 mb-4">
+        We offer premium charter services for private flights, corporate travel, and special events.
+      </p>
+
+      <p class="text-blue-800 mb-6">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sequi eum in quaerat incidunt ut.
+      </p>
+
+      <h3 class="font-semibold text-lg mb-2">Aircrafts</h3>
+      <p class="text-gray-600 mb-6">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      </p>
+
+      <h3 class="font-semibold text-lg mb-2">Charters</h3>
+      <p class="text-gray-600 mb-6">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      </p>
+
+      <button class="bg-blue-900 text-white px-6 py-2 rounded hover:bg-blue-700">
+        RESERVATION
+      </button>
+
+      <!-- Our Clients -->
+      <div class="mt-10 flex flex-col md:flex-row gap-6">
+        <div class="md:w-1/2">
+          <h3 class="text-2xl font-semibold text-gray-700">Our Clients</h3>
+          <p class="text-gray-600 mt-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque veritatis fugit eos magnam cupiditate itaque, cum sed reprehenderit perspiciatis corrupti facere laborum esse numquam totam quidem perferendis nihil dolorum atque?
+          </p>
+        </div>
+
+        <div class="md:w-1/2 bg-blue-900 text-white p-4 rounded">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam commodi rem Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut fugiat soluta quidem, dolores rem eveniet voluptate ea atque assumenda, neque dolor ipsam fuga nisi pariatur inventore facere provident reprehenderit officia.</maxime>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-black py-6">
+  <p class="text-gray-400 text-center text-sm">
+    © 2024 AIRLINES INTERNATIONAL TRAVELS. All rights reserved.
+  </p>
+</footer>
+
+</body>
+</html>
